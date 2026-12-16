@@ -6,8 +6,6 @@ import { motion } from "framer-motion";
 import {
   ArrowUpRight,
   Download,
-  Linkedin,
-  Mail,
 } from "lucide-react";
 import { portfolio } from "@/data/portfolio";
 
