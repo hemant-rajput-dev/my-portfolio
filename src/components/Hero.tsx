@@ -37,6 +37,15 @@ export default function Hero() {
           <Link href="#contact" className="secondary-button">
             Contact Me
           </Link>
+
+          <a
+            href="/resume.pdf"
+            download="Hemant-Kumar-Resume.pdf"
+            className="resume-button"
+          >
+            <span>Download Resume</span>
+            <span>↓</span>
+          </a>
         </div>
 
         <div className="social-links">
