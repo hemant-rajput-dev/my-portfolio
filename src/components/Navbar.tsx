@@ -1,17 +1,16 @@
-
 "use client";
 
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 
-const navigation = [
-  { name: "About", href: "#about" },
-  { name: "Skills", href: "#skills" },
-  { name: "Experience", href: "#experience" },
-  { name: "Architecture", href: "#architecture" },
-  { name: "Projects", href: "#projects" },
-  { name: "AI Engineering", href: "#ai-engineering" },
-  { name: "Contact", href: "#contact" },
+const links = [
+  ["About", "#about"],
+  ["Skills", "#skills"],
+  ["Experience", "#experience"],
+  ["Architecture", "#architecture"],
+  ["Projects", "#projects"],
+  ["AI Engineering", "#ai"],
+  ["Contact", "#contact"],
 ];
 
 export default function Navbar() {
@@ -19,42 +18,19 @@ export default function Navbar() {
 
   return (
     <header className="navbar">
-      <nav className="container nav-content">
-        <a href="#" className="logo">
-          ENGINEER<span>.</span>
+      <nav className="nav-container" aria-label="Main navigation">
+        <a className="nav-logo" href="#home" onClick={() => setOpen(false)}>
+          HK<span>.</span>
         </a>
-
-        <div className="desktop-links">
-          {navigation.map((item) => (
-            <a key={item.name} href={item.href}>
-              {item.name}
-            </a>
-          ))}
-        </div>
-
-        <button
-          className="menu-button"
-          onClick={() => setOpen(!open)}
-          aria-label="Toggle navigation"
-          aria-expanded={open}
-        >
-          {open ? <X /> : <Menu />}
+        <button className="menu-button" onClick={() => setOpen(!open)} aria-label={open ? "Close menu" : "Open menu"}>
+          {open ? <X size={23} /> : <Menu size={23} />}
         </button>
-      </nav>
-
-      {open && (
-        <div className="mobile-links">
-          {navigation.map((item) => (
-            <a
-              key={item.name}
-              href={item.href}
-              onClick={() => setOpen(false)}
-            >
-              {item.name}
-            </a>
+        <div className={`nav-links ${open ? "active" : ""}`}>
+          {links.map(([label, href]) => (
+            <a key={href} href={href} onClick={() => setOpen(false)}>{label}</a>
           ))}
         </div>
-      )}
+      </nav>
     </header>
   );
 }

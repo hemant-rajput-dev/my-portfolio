@@ -1,92 +1,99 @@
 
-import Link from "next/link";
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+"use client";
+
+import Image from "next/image";
+import { motion } from "framer-motion";
+import {
+  ArrowUpRight,
+  Download,
+  Linkedin,
+  Mail,
+} from "lucide-react";
 import { portfolio } from "@/data/portfolio";
 
 export default function Hero() {
   return (
-    <section className="hero container">
-      <div className="hero-content">
-        <p className="eyebrow">
-          SOFTWARE ENGINEERING & TECHNOLOGY
-        </p>
+    <section className="hero" id="home">
+      <div className="hero-glow" />
 
-        <h1>
-          Engineering
-          <br />
-          <span>Enterprise & AI</span>
-          <br />
-          Solutions.
-        </h1>
+      <div className="container hero-container">
+        <motion.div
+          className="hero-content"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+        >
+          <p className="eyebrow hero-eyebrow">
+            SENIOR FULL STACK ENGINEER
+          </p>
 
+          <h1 className="hero-title">
+            Engineering <span>Enterprise</span> Software & AI Solutions.
+          </h1>
 
-        <h2 className="hero-role">
-          Senior Software Engineer
-          <span> | Solution Architect | AI Engineer</span>
-        </h2>
+          <p className="hero-description">
+            Senior Full Stack Engineer and Software Consultant with
+            10+ years of experience building scalable, cloud-native
+            and AI-enabled enterprise platforms.
+          </p>
 
-        <p className="hero-description">
-          {portfolio.introduction}
-        </p>
+          <div className="hero-actions">
+            <a href="#projects" className="button button-primary">
+              Explore Projects <ArrowUpRight size={17} />
+            </a>
 
-        <div className="hero-actions">
-          <Link href="#projects" className="primary-button">
-            Explore Projects <ArrowUpRight size={18} />
-          </Link>
+            <a href="#contact" className="button button-secondary">
+              Contact Me
+            </a>
 
-          <Link href="#contact" className="secondary-button">
-            Contact Me
-          </Link>
+            <a
+              href="/resume.pdf"
+              download="Hemant-Kumar-Resume.pdf"
+              className="button button-outline"
+            >
+              <Download size={17} />
+              Download Resume
+            </a>
+          </div>
 
-          <a
-            href="/resume.pdf"
-            download="Hemant-Kumar-Resume.pdf"
-            className="resume-button"
-          >
-            <span>Download Resume</span>
-            <span>↓</span>
-          </a>
-        </div>
+          <div className="hero-socials">
+            <a href={portfolio.github} target="_blank" rel="noreferrer">
+              GitHub <ArrowUpRight size={14} />
+            </a>
 
-        <div className="social-links">
-          <a
-            href={portfolio.social.github}
-            target="_blank"
-            rel="noreferrer"
-          >
-            GitHub ↗
-          </a>
+            <a href={portfolio.linkedin} target="_blank" rel="noreferrer">
+              LinkedIn <ArrowUpRight size={14} />
+            </a>
 
-          <a
-            href={portfolio.social.linkedin}
-            target="_blank"
-            rel="noreferrer"
-          >
-            LinkedIn ↗
-          </a>
-        </div>
+            <a href={`mailto:${portfolio.email}`}>
+              Email <ArrowUpRight size={14} />
+            </a>
+          </div>
+        </motion.div>
+
+        <motion.div
+          className="hero-visual"
+          initial={{ opacity: 0, x: 20 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.7, delay: 0.15 }}
+        >
+          <div className="photo-frame">
+            <Image
+              src="/profile.jpg"
+              alt="Hemant Kumar - Senior Full Stack Engineer"
+              width={520}
+              height={620}
+              priority
+              className="profile-photo"
+            />
+          </div>
+
+          <div className="photo-caption">
+            <span className="status-dot" />
+            Engineering scalable digital experiences
+          </div>
+        </motion.div>
       </div>
-
-      <div className="hero-card">
-        <div className="glow-circle" />
-
-        <p>PROFESSIONAL EXPERIENCE</p>
-
-        <h2>{portfolio.experience}</h2>
-
-        <p>Software Engineering Experience</p>
-
-        <div className="hero-tags">
-          <span>Frontend</span>
-          <span>Backend</span>
-          <span>Architecture</span>
-          <span>AI Engineering</span>
-        </div>
-      </div>
-
-      <a href="#about" className="scroll-link">
-        <ArrowDown size={16} /> Explore Portfolio
-      </a>
     </section>
   );
 }

@@ -1,14 +1,12 @@
+import { portfolio } from "@/data/portfolio";
 
 export default function Footer() {
   return (
     <footer className="footer">
-      <p>
-        © 2026 Hemant Kumar. All rights reserved.
-      </p>
-
-      <p>
-        Designed & Built with Next.js, TypeScript and Tailwind CSS.
-      </p>
+      <div className="container footer-inner">
+        <p>© 2026 {portfolio.name}. All rights reserved.</p>
+        <p>Designed & built with Next.js and TypeScript.</p>
+      </div>
     </footer>
   );
 }

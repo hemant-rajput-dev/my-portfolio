@@ -1,47 +1,64 @@
 
-import { Mail } from "lucide-react";
+"use client";
+
+import { motion } from "framer-motion";
+import { ArrowUpRight, Mail } from "lucide-react";
+import SectionHeading from "./SectionHeading";
 import { portfolio } from "@/data/portfolio";
 
 export default function Contact() {
   return (
-    <section id="contact" className="section container">
-      <div className="contact-card">
-        <p className="eyebrow">GET IN TOUCH</p>
+    <section className="section contact-section" id="contact">
+      <div className="container">
+        <SectionHeading
+          eyebrow="Get In Touch"
+          title="Let's build something meaningful"
+          description="For engineering leadership, solution architecture, full-stack development and AI-enabled product opportunities."
+        />
 
-        <h2>
-          Let's Build Something <span>Great.</span>
-        </h2>
-
-        <p>
-          Open to professional opportunities, collaborations
-          and interesting engineering challenges.
-        </p>
-
-        <a
-          href={`mailto:${portfolio.email}`}
-          className="primary-button"
+        <motion.div
+          className="panel contact-card"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
         >
-          <Mail size={18} />
-          Email Me
-        </a>
+          <div className="contact-card-content">
+            <div className="contact-icon">
+              <Mail size={25} />
+            </div>
 
-        <div className="social-links">
-          <a
-            href={portfolio.social.github}
-            target="_blank"
-            rel="noreferrer"
-          >
-            GitHub ↗
-          </a>
+            <div>
+              <span className="contact-label">Email me at</span>
+              <a
+                href={`mailto:${portfolio.email}`}
+                className="contact-email"
+              >
+                {portfolio.email}
+              </a>
+            </div>
+          </div>
 
-          <a
-            href={portfolio.social.linkedin}
-            target="_blank"
-            rel="noreferrer"
-          >
-            LinkedIn ↗
-          </a>
-        </div>
+          <div className="contact-links">
+            <a
+              href={portfolio.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              className="contact-link"
+            >
+              LinkedIn <ArrowUpRight size={17} />
+            </a>
+
+            <a
+              href={portfolio.github}
+              target="_blank"
+              rel="noreferrer"
+              className="contact-link"
+            >
+              GitHub <ArrowUpRight size={17} />
+            </a>
+          </div>
+        </motion.div>
       </div>
     </section>
   );

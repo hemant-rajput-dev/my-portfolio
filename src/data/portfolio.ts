@@ -1,74 +1,59 @@
 export const portfolio = {
   name: "Hemant Kumar",
-
-  title: "Senior Full Stack Engineer",
-
-  designations: [
-    "Senior Full Stack Engineer",
-    "Software Consultant",
-    "Solution Architect",
-    "AI Engineer",
-  ],
-
-  experience: "11+ Years",
-
+  role: "Senior Full Stack Engineer",
+  headline: "Building scalable software and AI-powered enterprise solutions.",
+  experience: "10+",
   location: "India",
-
   email: "hemantrajput.tech@gmail.com",
-
-  introduction:
-    "Architecting scalable enterprise platforms, cloud-native applications and intelligent AI-powered solutions.",
-
-  about:
-    "Senior Full Stack Engineer and Software Consultant with 10+ years of experience building scalable, cloud-native and AI-enabled enterprise platforms. Experienced in frontend and backend engineering, enterprise SaaS architecture, microservices, cloud infrastructure, system design and Generative AI. Passionate about solving complex engineering problems, modernizing enterprise systems and delivering high-performance software solutions.",
-
-  social: {
-    github: "https://github.com/hemant-rajput-dev",
-    linkedin: "https://linkedin.com/in/hemant-rajput-dev",
-  },
-
+  linkedin: "https://linkedin.com/in/hemant-rajput-dev",
+  github: "https://github.com/hemant-rajput-dev",
+  summary:
+    "Senior Full Stack Engineer and Software Consultant with 10+ years of experience building scalable, cloud-native and AI-enabled enterprise platforms. Experienced across frontend engineering, backend services, distributed systems, cloud migration and applied GenAI solutions.",
   achievements: [
-    {
-      value: "1M+",
-      label: "Platform Users",
-      description: "Scaled enterprise Contact Center SaaS platform",
-    },
-    {
-      value: "20+",
-      label: "Engineers",
-      description: "Led cross-functional engineering team",
-    },
-    {
-      value: "2x",
-      label: "Extraordinary Award",
-      description: "Recognized among top 3% performers",
-    },
-    {
-      value: "0.5M",
-      label: "Daily Interactions",
-      description: "Approximate platform user interactions",
-    },
+    { value: "10+", label: "Years of experience" },
+    { value: "1M+", label: "Platform users supported" },
+    { value: "20+", label: "Cross-functional team members led" },
+    { value: "2×", label: "Extraordinary Award recipient" },
   ],
-
   skills: [
     {
-      category: "Programming Languages",
-      items: ["JavaScript", "TypeScript"],
+      title: "Frontend Engineering",
+      items: [
+        "Angular",
+        "React.js",
+        "JavaScript",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "RxJS",
+      ],
     },
     {
-      category: "Frontend Development",
-      items: ["Angular", "React.js", "HTML5", "CSS3", "RxJS"],
+      title: "Backend Engineering",
+      items: [
+        "Node.js",
+        "Express.js",
+        "REST APIs",
+        "GraphQL",
+        "JWT",
+        "Authentication",
+        "Authorization",
+      ],
     },
     {
-      category: "Backend Development",
-      items: ["Node.js", "Express.js", "Asynchronous Programming"],
+      title: "Architecture & Design",
+      items: [
+        "Microservices",
+        "Multi-Tenant SaaS",
+        "HLD",
+        "LLD",
+        "SOLID",
+        "Design Patterns",
+        "API Design",
+      ],
     },
     {
-      category: "API Development & Security",
-      items: ["REST APIs", "GraphQL", "Authentication", "Authorization", "JWT"],
-    },
-    {
-      category: "Databases",
+      title: "Databases",
       items: [
         "MongoDB",
         "PostgreSQL",
@@ -78,212 +63,206 @@ export const portfolio = {
       ],
     },
     {
-      category: "Architecture & Design",
-      items: [
-        "Microservices",
-        "Multi-Tenant SaaS",
-        "High Level Design",
-        "Low Level Design",
-        "SOLID Principles",
-        "Design Patterns",
-        "System Design",
-      ],
-    },
-    {
-      category: "Cloud & DevOps",
+      title: "Cloud & DevOps",
       items: [
         "AWS",
-        "AWS EKS",
+        "EKS",
         "EC2",
         "S3",
         "Lambda",
         "CloudWatch",
         "Docker",
-        "Docker Swarm",
         "Kubernetes",
         "CI/CD",
         "GitHub Actions",
-        "Git",
       ],
     },
     {
-      category: "Testing",
-      items: ["Jest", "Unit Testing", "Integration Testing"],
-    },
-    {
-      category: "AI & Generative AI",
+      title: "AI & GenAI",
       items: [
-        "LLMs",
         "LangChain",
         "RAG",
         "MCP",
         "Pinecone",
-        "HuggingFace",
+        "Hugging Face",
         "Prompt Engineering",
         "AI Agents",
         "Vector Databases",
-        "OpenAI API",
-        "Claude API",
+      ],
+    },
+    {
+      title: "Testing & Quality",
+      items: ["Jest", "Unit Testing", "Integration Testing", "Code Reviews"],
+    },
+    {
+      title: "Ways of Working",
+      items: [
+        "Agile",
+        "Technical Leadership",
+        "Stakeholder Collaboration",
+        "Mentoring",
       ],
     },
   ],
-
-  experiences: [
+  experienceItems: [
     {
-      company: "GlobalLogic Pvt. Ltd.",
+      company: "GlobalLogic",
       role: "Software Consultant",
-      duration: "October 2020 – Present",
-      responsibilities: [
-        "Led modernization of a French telecom Contact Center SaaS platform from legacy Angular to Angular 16 and JavaScript to TypeScript.",
-        "Led Reporting and Supervision modules with a 20+ member cross-functional engineering team.",
-        "Contributed to scaling the platform from 200K to 1M+ users through API optimization, frontend improvements and database tuning.",
-        "Designed and developed REST APIs and AWS-hosted microservices using Node.js and Express.",
-        "Led infrastructure modernization from Docker Swarm to AWS EKS (Kubernetes).",
-        "Built Generative AI and AI-agent proofs of concept using LangChain, RAG, Pinecone, MCP and LLMs.",
-        "Worked directly with French client stakeholders through demos, UAT and production releases.",
+      period: "Oct 2020 – Present",
+      points: [
+        "Led modernization of a French telecom Contact Center SaaS platform, upgrading legacy Angular applications to Angular 16 and migrating JavaScript codebases to TypeScript.",
+        "Served as technical lead for Reporting and Supervision modules, coordinating a cross-functional team of 20+ members.",
+        "Contributed to platform scalability from approximately 200K to 1M+ users and supported around 0.5M daily interactions through API, frontend and database optimization.",
+        "Designed REST APIs and AWS-based microservices using Node.js and Express.",
+        "Supported migration from Docker Swarm to AWS EKS / Kubernetes to improve deployment automation, reliability and scalability.",
+        "Built GenAI and agentic proof-of-concepts using LangChain, RAG, Pinecone, MCP and prompt engineering.",
+        "Collaborated with French client stakeholders through sprint demos, UAT and production releases.",
       ],
     },
     {
       company: "Technology 9 Labs",
       role: "Senior Software Engineer",
-      duration: "October 2019 – September 2020",
-      responsibilities: [
-        "Designed and developed enterprise-grade web applications using Angular, Node.js and MongoDB.",
-        "Delivered multiple client projects while improving application performance and maintainability.",
-        "Collaborated with QA and product teams to reduce production defects and accelerate releases.",
+      period: "Oct 2019 – Sep 2020",
+      points: [
+        "Built and enhanced enterprise applications using Angular, Node.js and MongoDB.",
+        "Improved application performance, maintainability and collaboration across QA and product teams.",
       ],
     },
     {
       company: "Impulsive Web",
       role: "Senior Software Engineer",
-      duration: "May 2019 – October 2019",
-      responsibilities: [
-        "Developed responsive web applications and backend services for customer platforms.",
-        "Integrated backend APIs and optimized database interactions.",
+      period: "May 2019 – Oct 2019",
+      points: [
+        "Developed responsive web applications and backend services.",
+        "Worked on API integrations and database optimization.",
       ],
     },
     {
       company: "Tata Consultancy Services",
       role: "Software Engineer",
-      duration: "August 2018 – April 2019",
-      responsibilities: [
-        "Developed enterprise applications with distributed Agile teams.",
-        "Resolved production issues and implemented business features.",
+      period: "Aug 2018 – Apr 2019",
+      points: [
+        "Contributed to enterprise applications in Agile teams.",
+        "Delivered product enhancements and production issue fixes.",
       ],
     },
     {
       company: "Conqsys Information System",
       role: "Software Developer",
-      duration: "September 2015 – July 2018",
-      responsibilities: [
-        "Built full-stack web applications using JavaScript, Angular and Node.js.",
-        "Worked on UI development, backend APIs and database integration.",
+      period: "Sep 2015 – Jul 2018",
+      points: [
+        "Developed full-stack web applications using JavaScript, Angular and Node.js.",
+        "Worked across user interfaces, APIs and database integrations.",
       ],
     },
   ],
-
   projects: [
     {
-      number: "01",
       name: "Agentic Workflow & Automation Engine",
-      category: "GENERATIVE AI & AGENTIC SYSTEMS",
+      type: "AI Engineering",
       description:
-        "An autonomous multi-agent system integrating LLMs with internal APIs, databases and developer tools through the Model Context Protocol.",
-      technologies: [
+        "An agentic automation concept connecting LLMs with internal APIs, databases and developer tools through structured tool calling and MCP.",
+      stack: [
         "Node.js",
         "TypeScript",
         "LangChain",
         "MCP",
         "OpenAI API",
         "Claude API",
-        "Docker",
       ],
       highlights: [
-        "Multi-agent orchestration",
-        "Structured tool calling",
-        "Context management",
-        "Fallback guardrails",
+        "Multi-agent workflow orchestration",
+        "Context management and structured tool calling",
+        "Fallback handling and guardrails",
         "REST and streaming endpoints",
       ],
     },
     {
-      number: "02",
-      name: "French Contact Center SaaS Platform",
-      category: "ENTERPRISE SAAS & CLOUD ARCHITECTURE",
+      name: "Contact Center SaaS Platform",
+      type: "Enterprise SaaS",
       description:
-        "Modernization of a telecom Contact Center SaaS platform supporting workforce management, call monitoring, dashboards and operational analytics.",
-      technologies: [
-        "Angular 16",
-        "Node.js",
-        "TypeScript",
-        "AWS EKS",
-        "Docker",
-        "Kubernetes",
-      ],
+        "A workforce management, call monitoring, reporting and analytics platform for a French telecom customer.",
+      stack: ["Angular", "TypeScript", "Node.js", "AWS EKS", "Docker"],
       highlights: [
         "Platform scaled from 200K to 1M+ users",
-        "Angular modernization",
-        "JavaScript to TypeScript migration",
+        "Legacy Angular modernization",
         "Docker Swarm to AWS EKS migration",
-        "AI-powered enterprise knowledge retrieval POCs",
+        "GenAI and RAG proof-of-concepts",
       ],
     },
     {
-      number: "03",
       name: "Cofynd",
-      category: "MARKETPLACE PLATFORM",
+      type: "Marketplace Platform",
       description:
-        "A marketplace connecting businesses with coworking spaces and office rentals.",
-      technologies: ["Angular", "Node.js", "MongoDB", "REST APIs"],
+        "A coworking and office rental marketplace with scalable APIs and frontend experiences.",
+      stack: ["Angular", "Node.js", "MongoDB"],
       highlights: [
-        "Marketplace application development",
-        "Scalable REST APIs",
-        "Frontend optimization",
-        "AI-driven feature exploration",
+        "Marketplace user journeys",
+        "API and frontend optimization",
+        "More than 0.5M user interactions",
       ],
     },
     {
-      number: "04",
       name: "Pumpumpum",
-      category: "VEHICLE SUBSCRIPTION PLATFORM",
+      type: "Subscription Platform",
       description:
-        "A vehicle subscription platform with insurance and maintenance lifecycle management.",
-      technologies: ["Angular", "Node.js", "PostgreSQL"],
+        "A vehicle subscription platform covering insurance, maintenance, renewals and driver analytics.",
+      stack: ["Angular", "Node.js", "PostgreSQL"],
       highlights: [
-        "Vehicle subscription management",
-        "Insurance and maintenance lifecycle",
-        "Driver analytics",
-        "Subscription renewal",
-        "Vehicle performance monitoring",
+        "Vehicle subscription workflows",
+        "Driver and vehicle analytics",
+        "Nearly 0.2M read operations",
       ],
     },
   ],
-
+  architecture: [
+    {
+      title: "Scalable SaaS Architecture",
+      description:
+        "Multi-tenant application design, service boundaries, reliability and growth planning.",
+    },
+    {
+      title: "Microservices & API Design",
+      description:
+        "REST API design, service communication, authentication, authorization and integration patterns.",
+    },
+    {
+      title: "Cloud-Native Systems",
+      description:
+        "Containerized workloads, Kubernetes orchestration, AWS services and CI/CD practices.",
+    },
+    {
+      title: "LLD & Design Principles",
+      description:
+        "SOLID principles, object-oriented design, design patterns and maintainable code structures.",
+    },
+  ],
+  ai: [
+    "LLM Applications",
+    "LangChain",
+    "Retrieval-Augmented Generation",
+    "MCP",
+    "Pinecone",
+    "Vector Search",
+    "Prompt Engineering",
+    "AI Agents",
+    "Tool Calling",
+    "Hugging Face",
+  ],
   education: [
     {
       degree: "Master of Computer Applications (MCA)",
-      institution: "Lovely Professional University",
-      duration: "2013 – 2015",
+      school: "Lovely Professional University",
+      period: "2013 – 2015",
     },
     {
       degree: "Bachelor's Degree",
-      institution: "Lyallpur Khalsa College",
-      duration: "2009 – 2012",
+      school: "Lyallpur Khalsa College",
+      period: "2009 – 2012",
     },
   ],
-
   awards: [
-    "Extraordinary Award – twice, recognized among top 3% performers.",
-    "Multiple appreciation awards for engineering contributions and mentoring.",
-  ],
-
-  portfolioStack: [
-    "Next.js",
-    "TypeScript",
-    "Tailwind CSS",
-    "Framer Motion",
-    "Lucide React",
-    "GitHub",
-    "Vercel",
+    "Extraordinary Award – twice (top 3%)",
+    "Multiple appreciation awards",
   ],
 };

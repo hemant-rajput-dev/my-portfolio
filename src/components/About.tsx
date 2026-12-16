@@ -1,54 +1,63 @@
 
+"use client";
+
+import { motion } from "framer-motion";
+import SectionHeading from "./SectionHeading";
 import { portfolio } from "@/data/portfolio";
 
 export default function About() {
   return (
-    <section id="about" className="section container">
-      <p className="eyebrow">ABOUT ME</p>
+    <section className="section section-alt about-section" id="about">
+      <div className="container">
+        <SectionHeading
+          eyebrow="About Me"
+          title="Engineering with ownership and perspective"
+          description="A blend of hands-on engineering, system thinking and collaborative technical leadership."
+        />
 
-      <h2 className="section-title">
-        About <span>Myself</span>
-      </h2>
+        <div className="about-layout">
+          <motion.div
+            className="panel about-copy"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            <h3>Professional Summary</h3>
 
-      <div className="about-card">
-        <h3>
-          Engineering scalable enterprise solutions.
-        </h3>
+            <p>{portfolio.summary}</p>
 
-        <p>{portfolio.about}</p>
+            <p>
+              I enjoy solving complex product and platform challenges:
+              modernizing legacy systems, improving performance,
+              designing reliable services and exploring practical
+              applications of generative AI.
+            </p>
 
-        <div className="about-stats">
-          <div>
-            <strong>{portfolio.experience}</strong>
-            <span>Experience</span>
-          </div>
+            <div className="recognition">
+              <span className="recognition-label">Recognition</span>
+              <p>
+                Extraordinary Award – twice (top 3%), along with
+                multiple appreciation awards.
+              </p>
+            </div>
+          </motion.div>
 
-          <div>
-            <strong>Full Stack</strong>
-            <span>Engineering</span>
-          </div>
-
-          <div>
-            <strong>AI & Cloud</strong>
-            <span>Engineering</span>
+          <div className="about-stats">
+            {portfolio.achievements.map((item, index) => (
+              <motion.div
+                className="about-stat-card"
+                key={item.label}
+                initial={{ opacity: 0, y: 18 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.08 }}
+              >
+                <strong>{item.value}</strong>
+                <span>{item.label}</span>
+              </motion.div>
+            ))}
           </div>
         </div>
-      </div>
-
-      <h3 className="achievement-heading">
-        Career Highlights
-      </h3>
-
-      <div className="skills-grid">
-        {portfolio.achievements.map((item) => (
-          <article className="glass-card" key={item.label}>
-            <h2 className="achievement-value">
-              {item.value}
-            </h2>
-            <h3>{item.label}</h3>
-            <p>{item.description}</p>
-          </article>
-        ))}
       </div>
     </section>
   );

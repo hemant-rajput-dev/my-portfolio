@@ -1,33 +1,42 @@
 
+"use client";
+
+import { motion } from "framer-motion";
+import SectionHeading from "./SectionHeading";
 import { portfolio } from "@/data/portfolio";
 
 export default function Skills() {
   return (
-    <section id="skills" className="section container">
-      <p className="eyebrow">TECHNICAL EXPERTISE</p>
+    <section className="section section-alt" id="skills">
+      <div className="container">
+        <SectionHeading
+          eyebrow="Technical Expertise"
+          title="Technologies I work with"
+          description="A broad engineering toolkit across frontend, backend, architecture, cloud and applied AI."
+        />
 
-      <h2 className="section-title">
-        Technical <span>Expertise</span>
-      </h2>
+        <div className="skills-grid">
+          {portfolio.skills.map((group, index) => (
+            <motion.article
+              className="panel skill-card"
+              key={group.title}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.45, delay: index * 0.06 }}
+            >
+              <h3>{group.title}</h3>
 
-      <p className="section-description">
-        A comprehensive technology stack covering frontend,
-        backend, cloud-native engineering, software architecture
-        and Generative AI.
-      </p>
-
-      <div className="skills-grid">
-        {portfolio.skills.map((skill) => (
-          <article className="glass-card" key={skill.category}>
-            <h3>{skill.category}</h3>
-
-            <div className="skill-tags">
-              {skill.items.map((item) => (
-                <span key={item}>{item}</span>
-              ))}
-            </div>
-          </article>
-        ))}
+              <div className="tag-list">
+                {group.items.map((item) => (
+                  <span className="tag" key={item}>
+                    {item}
+                  </span>
+                ))}
+              </div>
+            </motion.article>
+          ))}
+        </div>
       </div>
     </section>
   );
