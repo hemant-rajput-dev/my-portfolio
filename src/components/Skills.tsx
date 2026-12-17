@@ -27,13 +27,13 @@ export default function Skills() {
             >
               <h3>{group.title}</h3>
 
-              <div className="tag-list">
-                {group.items.map((item) => (
-                  <span className="tag" key={item}>
-                    {item}
-                  </span>
-                ))}
-              </div>
+            <div className="skill-list">
+              {group.items.map((item) => (
+                <span className="skill-tag" key={item}>
+                  {item}
+                </span>
+              ))}
+            </div>
             </motion.article>
           ))}
         </div>
